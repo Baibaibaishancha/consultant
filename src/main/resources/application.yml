@@ -1,0 +1,26 @@
+langchain4j:
+  open-ai:
+    chat-model:
+      base-url: https://api.siliconflow.cn/v1
+      api-key: sk-wqwspokwxtiwwwimyhutqzbvfmxsdgulofasrazfahchqlbb
+      model-name: Pro/deepseek-ai/DeepSeek-V3.2
+      log-requests: true
+      log-responses: true
+
+    streaming-chat-model:
+      base-url: https://api.siliconflow.cn/v1
+      api-key: sk-wqwspokwxtiwwwimyhutqzbvfmxsdgulofasrazfahchqlbb
+      model-name: Qwen/Qwen3-8B
+      log-requests: true
+      log-responses: true
+
+
+
+logging:
+  level:
+    dev.langchain4j: debug
+spring:
+  data:
+    redis:
+      host: localhost
+      port: 6379
